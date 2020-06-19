@@ -1,4 +1,5 @@
 _**What are the xServer software wallets?**_
+
 It is a piece of software designed to host decentralized applications and get secondary or even tertiary streams of income due to dapp hosting. This special wallet allows for the gatekeeper to choose the desired application, and Tier. Additionally, a xServer owner has the freedom to unhost a project they no longer desire to support.
 
 _**xServer**_ - 
