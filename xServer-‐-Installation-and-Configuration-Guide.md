@@ -17,7 +17,7 @@ c. Check ‘Run xServer’ and click ‘Finish’. xServer will open and you can
 
 ![xs3](https://user-images.githubusercontent.com/59352730/85174088-02f31d80-b24b-11ea-850f-bb7282097062.png)
 
-3. Configuration
+3. xServer Database Connection
 
 a. Go to the xServer folder:
 Windows config location: %AppData%\Roaming\Blockcore\YOURDBNAME
