@@ -1,4 +1,4 @@
-* [x42 Protocol](Home)
+* [x42 Protocol](https://github.com/x42protocol/xServer/wiki/01.-x42-Protocol-%E2%80%90-Open.-Feeless.-Infinite)
 
 * [xServer](https://github.com/x42protocol/xServer/wiki/01.-xServer-%E2%80%90-Decentralize-the-Future)
 - Tier I (T1)
