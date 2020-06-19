@@ -1,4 +1,4 @@
-* [*x42 Protocol*](Home)
+* [_**x42 Protocol**_](Home)
 * - [Key Features](https://github.com/x42protocol/xServer/wiki/Architecture-and-Development)
 * - [Zero Fees for Transactions](https://github.com/x42protocol/xServer/wiki/Zero-Fees-for-Transactions)
 * - [Transactions per Second](https://github.com/x42protocol/xServer/wiki/Transactions-per-Second)
@@ -8,7 +8,7 @@
 * - [What are xCores and xServers?](https://github.com/x42protocol/xServer/wiki/What-are-xCores-and-xServers%3F)
 * - [Scalability](https://github.com/x42protocol/xServer/wiki/Scalability)
 
-* [xServer](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Decentralize-the-Future)
+* [_**xServer**_](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Decentralize-the-Future)
 * - [Identity and Reputation System](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
 
 
