@@ -22,20 +22,42 @@ Stack Builder does not need to be installed, uncheck it, click ‘Next >’
 
 Use the default Data Directory, click ‘Next >’
 
+![pgre4](https://user-images.githubusercontent.com/59352730/85171552-99244500-b245-11ea-9bc1-d874ae64159a.png)
+
 This section will only show for machines that had previously installed PostgreSQL, if it does not show up for you that is not a problem, click ‘Next >’
 
-Choose a password you will remember and retype it, for this beta we will be using ‘123456’ as a password for ease of configuration, click ‘Next >’
+![pgre5](https://user-images.githubusercontent.com/59352730/85171589-ab9e7e80-b245-11ea-92e1-a954a6120ca8.png)
 
-Don’t change the default PostgreSQL port, click ‘Next >’
+Choose a password you will remember and retype it, for this example we will be using ‘123456’ as a password for ease of configuration, your password should be stronger than that, click ‘Next >’
 
-Don’t change the default locale, click ‘Next >’
+![pgre6](https://user-images.githubusercontent.com/59352730/85171686-d5f03c00-b245-11ea-8837-aaf19910422d.png)
+
+You can use the default PostgreSQL port, if you don't save that port selection somewhere, you will need it later, click ‘Next >’
+
+![pgre7](https://user-images.githubusercontent.com/59352730/85171766-00da9000-b246-11ea-8f0c-8f37efe7d35b.png)
+
+You can change the default locale, if you do save that selection somewhere, you will need it later, click ‘Next >’
+
+![pgre8](https://user-images.githubusercontent.com/59352730/85171787-0fc14280-b246-11ea-9f45-6698a2620027.png)
 
 You will receive a Pre Installation Summary, click ‘Next >’
 
+![pgre9](https://user-images.githubusercontent.com/59352730/85171941-675fae00-b246-11ea-9061-996db34b4716.png)
+
 Click ‘Next >’
+
+![pgre10](https://user-images.githubusercontent.com/59352730/85171971-78102400-b246-11ea-9f19-aea9b4d1ec78.png)
 
 PostgreSQL will begin to install, this will take a few minutes.
 
+![pgre11](https://user-images.githubusercontent.com/59352730/85171997-84947c80-b246-11ea-9304-e59472d3c160.png)
+
 You are done with the installation of PostgreSQL, click ‘Finish’
 
+![pgre12](https://user-images.githubusercontent.com/59352730/85172047-a2fa7800-b246-11ea-9e66-1cccd45302a3.png)
+
 Now you will be prompted to reboot your computer, save your work and click ‘Yes’.
+
+![pgre13](https://user-images.githubusercontent.com/59352730/85172090-bc032900-b246-11ea-86c3-6335d59776e9.png)
+
+The PostgreSQL database is now installed, you can move on to the next steps of installation for xServer.
