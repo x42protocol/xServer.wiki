@@ -12,12 +12,12 @@
 * - [Identity and Reputation System](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
 
 
-* [PostgreSQL - Setup](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup)
+* [_**PostgreSQL - Setup**_](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup)
 
-* [xServer - Installation and Configuration Guide](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Installation-and-Configuration-Guide)
+* [_**xServer - Installation and Configuration Guide**_](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Installation-and-Configuration-Guide)
 
-* [xServer - Wallet Creation](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Wallet-Creation)
+* [_**xServer - Wallet Creation**_](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Wallet-Creation)
 
 * Blockchain DApp Store
 
-* [xCore](https://github.com/x42protocol/xCore/wiki)
+* [_**xCore**_](https://github.com/x42protocol/xCore/wiki)
