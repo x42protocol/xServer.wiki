@@ -1,0 +1,38 @@
+**How to install xServer**
+
+1. Download the latest client here in github: https://github.com/x42protocol/xServer/releases
+
+2. Install xServer Beta by following these steps:
+
+a. Click ‘I Agree’.
+
+![xs1](https://user-images.githubusercontent.com/59352730/85173840-83fde500-b24a-11ea-9ff2-55658bbeea63.png)
+
+
+b. Use the default Destination Folder, click ‘Install’.
+
+![xs2](https://user-images.githubusercontent.com/59352730/85173969-ca534400-b24a-11ea-97d9-6ce29336f052.png)
+
+c. Check ‘Run xServer’ and click ‘Finish’. xServer will open and you can immediately close it, this is done so some system files are created for the configuration step.
+
+![xs3](https://user-images.githubusercontent.com/59352730/85174088-02f31d80-b24b-11ea-850f-bb7282097062.png)
+
+3. Configuration
+
+a. Go to the xServer folder:
+Windows config location: %AppData%\Roaming\Blockcore\YOURDBNAME
+Linux config location: Located in your home directory ~/
+
+b. Edit the xServer.conf file to make any configuration changes for the desired environment.
+
+![xs4](https://user-images.githubusercontent.com/59352730/85174419-b8be6c00-b24b-11ea-8534-33577c4ea09c.png)
+
+Go to line 23 of xServer.conf, if should look like this:
+
+**#connectionstring=User ID=postgres;Password=password;Host=localhost;Port=5432;Database=x42; **
+
+Edit it with your chosen password, port and database name, for this example we user '123456' as a password, the default '5432' PostgreSQL port and x42 for the database name, it will look similar to this:
+
+**connectionstring=User ID=postgres;Password=_123456_;Host=localhost;Port=5432;Database=x42;**
+
+This is the string that allows for PostgreSQL connection with xServer, without it the server will not start. Save the file xServer.conf file after you have made the changes.
