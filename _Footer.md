@@ -1,1 +1,0 @@
-x42 Protocol - Decentralizing the Future.
