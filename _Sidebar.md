@@ -1,4 +1,4 @@
-* [x42 Protocol](Home)
+* [*x42 Protocol*](Home)
 * - [Key Features](https://github.com/x42protocol/xServer/wiki/Architecture-and-Development)
 * - [Zero Fees for Transactions](https://github.com/x42protocol/xServer/wiki/Zero-Fees-for-Transactions)
 * - [Transactions per Second](https://github.com/x42protocol/xServer/wiki/Transactions-per-Second)
