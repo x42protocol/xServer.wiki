@@ -11,7 +11,7 @@ Along with the xCore wallet, this is the backbone of the entire x42 protocol blo
 
 _Capabilities of the Tier I xServer:_
 
-1. All the capabilities of the xCore, including staking
+1. Cold Staking via the delegation system (xCore)
 2. Hosting of decentralized applications
 3. Hosting of side blockchains
 4. More voting power inside the network when compared to the xCore wallet
