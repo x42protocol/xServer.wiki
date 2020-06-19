@@ -18,6 +18,6 @@
 
 * [xServer - Wallet Creation](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Wallet-Creation)
 
-* [xCore](https://github.com/x42protocol/xCore/wiki)
+* Blockchain DApp Store
 
-Blockchain DApp Store
+* [xCore](https://github.com/x42protocol/xCore/wiki)
