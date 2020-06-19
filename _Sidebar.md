@@ -9,7 +9,7 @@
   * [Scalability](https://github.com/x42protocol/xServer/wiki/Scalability)
 
 * [_**xServer**_](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Decentralize-the-Future)
- * - [Identity and Reputation System](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
+  * - [Identity and Reputation System](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
 
 
 * [_**PostgreSQL - Setup**_](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup)
