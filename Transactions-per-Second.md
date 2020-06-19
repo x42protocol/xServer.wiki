@@ -1,0 +1,3 @@
+Currently the x42 main blockchain supports around seventy (70) transactions per second, but the common bottleneck of TPS does not affect x42 as applications can be designed with x42 development tools to send and receive as many transactions as the developer deems necessary. 
+The x42 main blockchain already supports over ten times the number of transactions compared to what Bitcoin is capable of as at the writing of this document.
+All xServer transactions are going to be made off-chain, so the limit imposed by the main blockchain only affects regular x42 transactions from xCore to xCore, xServer to xServer transactions do not rely on the block time (roughly a minute) and can be instantly sent and received by all xServers across the globe at the same time.
