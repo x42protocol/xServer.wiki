@@ -1,5 +1,7 @@
 Welcome to x42 Protocol.
 
+![Gabriel](https://user-images.githubusercontent.com/41244965/85170574-d16a5a00-b22a-11ea-84cc-ce14f9cc0a66.png)
+
 This page is dedicated to introducing, explaining the function, features and implementation of xServers in the xServer network.
 
 The x42 blockchain allows for the support of several types of server. The xServer is a special type of wallet that runs on dedicated hardware to allow for the decentralization of applications (DApps), processing, data storage and validation.
