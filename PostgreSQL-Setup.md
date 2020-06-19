@@ -16,7 +16,10 @@ Open the file you have downloaded, if you are prompted to run the program click 
 
 Select the default Installation Directory, click ‘Next >’
 
+![pgre3](https://user-images.githubusercontent.com/59352730/85171354-40ed4300-b245-11ea-8484-975fba4bd74a.png)
+
 Stack Builder does not need to be installed, uncheck it, click ‘Next >’
+
 
 Use the default Data Directory, click ‘Next >’
 
