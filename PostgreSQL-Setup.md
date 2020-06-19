@@ -3,6 +3,7 @@
 First, we will install xServer’s database using PostgreSQL.
 
 PostgreSQL Installation Steps:
+
 a.Download the latest version of PostgreSQL to your operating system: https://www.postgresql.org/download/
 
 b.Install PostgreSQL by following these steps:
