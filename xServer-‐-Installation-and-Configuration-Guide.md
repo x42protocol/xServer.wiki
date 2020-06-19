@@ -29,7 +29,7 @@ b. Edit the xServer.conf file to make any configuration changes for the desired 
 
 Go to line 23 of xServer.conf, if should look like this:
 
-**#connectionstring=User ID=postgres;Password=password;Host=localhost;Port=5432;Database=x42; **
+**#connectionstring=User ID=postgres;Password=password;Host=localhost;Port=5432;Database=x42;**
 
 Edit it with your chosen password, port and database name, for this example we user '123456' as a password, the default '5432' PostgreSQL port and x42 for the database name, it will look similar to this:
 
