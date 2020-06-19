@@ -1,5 +1,5 @@
 **Install xServer on your VPS or dedicated PC**
-Test
+
 First, we will install xServer’s database using PostgreSQL.
 
 PostgreSQL Installation Steps:
