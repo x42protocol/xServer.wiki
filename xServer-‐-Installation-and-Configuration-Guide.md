@@ -1,6 +1,6 @@
 **How to install xServer**
 
-1. Download the latest client [HERE](https://github.com/x42protocol/xServer/releases)
+1. Download the latest client [HERE](https://github.com/x42protocol/xServer/releases).
 
 2. Install xServer Beta by following these steps:
 
