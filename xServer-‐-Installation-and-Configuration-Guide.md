@@ -1,5 +1,7 @@
 **How to install xServer**
 
+Do not do this before you install PostgreSQL, you can find the guide [HERE](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup).
+
 1. Download the latest client [HERE](https://github.com/x42protocol/xServer/releases).
 
 2. Install xServer Beta by following these steps:
