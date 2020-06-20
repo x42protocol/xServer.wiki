@@ -10,9 +10,11 @@ The x42 blockchain allows for the support of several types of server. The xServe
 xServers runs not only those types of processes, it will also support the network by signing transactions, propagating network information and allowing for the server owner to both get paid and pay for hosting applications of the most diverse types. xServers are divided in three tiers, from one to three, and those all work side by side to decentralize applications the xServer network so they can be used by xCore clients.
 
 You can click here to learn more about the details of each xServer Tier:
-[Tier I - The Backbone](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-I)
-[Tier II - The Profiler](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-II)
-[Tier III - The Spy](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-III)
 
+[Tier I - The Backbone](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-I)
+
+[Tier II - The Profiler](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-II)
+
+[Tier III - The Spy](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-III)
 
 The complete xServer network allows all users to use a Blockchain DApp Store that allows for the download, upload, rating and maintain all decentralized applications installed on your xServers and xCore wallets. It is fairly similar to the Google Play or Apple Store to allow for ease of use.
