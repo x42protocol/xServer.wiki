@@ -4,7 +4,7 @@ Decentralize the Future
 
 Welcome to x42 Protocol's xServer wiki page.
 
-This page is dedicated to introducing, explaining the function, features and implementation of xServers in the xServer network. This wiki is ever evolving and all users are invited to take part in making it better, you can do so by adding a new issue under the 'Wiki Updates' label here: https://github.com/x42protocol/xServer/issues
+This page is dedicated to introducing, explaining the function, features and implementation of xServers in the xServer network. This wiki is ever evolving and all users are invited to take part in making it better, you can do so by adding a new issue under the 'Wiki Updates' label [HERE](https://github.com/x42protocol/xServer/issues).
 
 The x42 blockchain allows for the support of several types of server. The xServer is a special type of wallet that runs on dedicated hardware to allow for the decentralization of applications (DApps), processing, data storage and validation.
 xServers runs not only those types of processes, it will also support the network by signing transactions, propagating network information and allowing for the server owner to both get paid and pay for hosting applications of the most diverse types. xServers are divided in three tiers, from one to three, and those all work side by side to decentralize applications the xServer network so they can be used by xCore clients.
