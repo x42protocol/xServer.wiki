@@ -30,7 +30,6 @@ _Capabilities of the Tier II xServer:_
 1. All capabilities of the Tier I xServer, including staking
 2. Has more voting power than a Tier I
 3. Allows for the network creation for xProfiles
-4. Instant transactions (TBI)
 
 xServer - Tier III
 The Tier III xServer requires one hundred thousand coins (100,000 x42) to be sent to the delegated wallet, a portion of those coins will be able to stake, the rest will be used to tumble funds from users. This type of xServer provides a unique and useful service to the network: anonymous instant transactions. This service will have a fee determined by the xServer owner and will allow every type of wallet to make anonymous transactions by just checking the ‘Private Transaction’ option.
@@ -40,6 +39,5 @@ _Capabilities of the Tier III xServer:_
 1. All capabilities of the Tier I xServer, including being able to stake a portion of its funds
 2. Has more network voting power than a Tier II
 3. Instant and private transactions
-4. Atomic swaps will be eventually added to T3 xServer (TBI)
 
 The complete xServer network allows all users to use a Blockchain DApp Store that allows for the download, upload, rating and maintain all decentralized applications installed on your xServers and xCore wallets. It is fairly similar to the Google Play or Apple Store to allow for ease of use.
