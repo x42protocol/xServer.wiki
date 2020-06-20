@@ -1,5 +1,7 @@
 _**Identity and reputation system is hosted by Tier II xServers.**_
 
+The Tier II xServer provides a network-wide system that allows any user to create an xProfile, this profile will be linked to a unique alias and wallet address and will interact with every DApp that requires some sort of registration or identification of any kind, the combination of the xProfile and DApp requests creates the network colloquially known as the x42 reputation system.
+
 To best explain the reputation system consider services like Uber or AirBnB, in which you have a service provider and a customer, the x42 reputation system works much in the same way with the main difference being that it applies to everything. 
 
 In the x42 reputation system you will be allowed to grade not only services and DApps, but users and servers based on your experiences and interactions with them on a scale of one to five. Every user of the reputation system will be required to choose a particular wallet they own, and register it in the reputation system and their identity that they choose. That wallet is going to have a unique handle linked to it, and that handle can be used not only to make transactions, but also to grade other users and services. This registration is going to cost twenty (20) x42 coins on the main network (that cost will be adjusted accordingly, 20 x42 or 20 united states dollars, whichever is lowest). The registration fee will be sent to the first Tier II xServer owner that processes the registration and authenticates it to the rest of the network. 
