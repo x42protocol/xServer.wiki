@@ -15,5 +15,5 @@ You'll need to install the following prerequsistes before getting started:
    * Linux (TUX)
 
 4. xServer setup using [xCore](https://github.com/x42protocol/xCore/wiki)
-   * Windows (WIN)
+   * [Windows (WIN)](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore) 
    * Linux (TUX)
