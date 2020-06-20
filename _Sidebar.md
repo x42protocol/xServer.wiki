@@ -4,7 +4,7 @@
     * [Identity and Reputation System](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
   * [Tier III](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-III)
 
-* [_**Setup Guide**_](Setup)
+* [_**xServer Setup Guides**_](Setup)
 
 * Host Decentralized Apps
 
