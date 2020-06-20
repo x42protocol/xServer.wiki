@@ -2,7 +2,7 @@ The wallet creation process for xServer is very straightforward, users should al
 
 a. _**Always choose strong passwords that you will remember or that you can write down somewhere safe**_.
 
-b. _**Always backup your wallet file in an offline pendrive or similar data device**_.
+b. _**Always backup your wallet file in an offline flash drive or similar data device**_.
 
 c. _**Never screenshot your seed words or password**_.
 
