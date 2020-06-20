@@ -6,7 +6,7 @@ You'll need to install the following prerequsistes before getting started
    * Linux
 
 2. Download xServer and Install
-   * Windows
+   * [Windows](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Installation-and-Configuration-Guide)
    * Linux
 
 3. Configure
