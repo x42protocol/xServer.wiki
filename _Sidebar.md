@@ -10,4 +10,4 @@
 
 * [_**x42 Protocol**_](Home)
   * [About x42](https://github.com/x42protocol/xCore/wiki)
-  * [_**xCore**_](https://github.com/x42protocol/xCore/wiki)
+  * [xCore](https://github.com/x42protocol/xCore/wiki)
