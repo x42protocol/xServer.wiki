@@ -13,3 +13,7 @@ You'll need to install the following prerequsistes before getting started:
 3. Wallet Creation
    * [Windows (WIN)](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Wallet-Creation)
    * Linux (TUX)
+
+4. xServer setup using [xCore](https://github.com/x42protocol/xCore/wiki)
+   * Windows (WIN)
+   * Linux (TUX)
