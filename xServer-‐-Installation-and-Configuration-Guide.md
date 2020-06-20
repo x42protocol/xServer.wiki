@@ -32,7 +32,7 @@ Find this string on the text file
 **#connectionstring=User ID=postgres;Password=password;Host=localhost;Port=5432;Database=x42;**
 
 **Do not forget to take out the line comment (#) otherwise the connection string will not work.**
-Edit it with your chosen password, port and database name, for this example we user '123456' as a password, the default '5432' PostgreSQL port and x42 for the database name, it will look similar to this:
+Edit it with your chosen password, port and database name, for this example we used '123456' as a password, the default '5432' PostgreSQL port and x42 for the database name, it will look similar to this:
 
 **connectionstring=User ID=postgres;Password=_123456_;Host=localhost;Port=5432;Database=x42;**
 
