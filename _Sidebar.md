@@ -4,9 +4,6 @@
   * Tier III
 
 * [_**Setup**_](Setup)
-  * [(Win) PostgreSQL - Setup](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup)
-  * [(Win) xServer - Installation and Configuration Guide](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Installation-and-Configuration-Guide)
-   * [(Win) xServer configuration](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Wallet-Creation)
 
 * Host Decentralized Apps
 
