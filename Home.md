@@ -1,4 +1,4 @@
-Decentralize the Future
+# Decentralize the Future
 
 ![xs1](https://user-images.githubusercontent.com/41244965/85176865-0e891900-b238-11ea-9b60-f040f7ceec65.png)
 
