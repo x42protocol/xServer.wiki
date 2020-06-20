@@ -12,9 +12,9 @@
   * [Identity and Reputation System](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
 
 * [_**Setup**_](Setup)
-  * [_**(Win) PostgreSQL - Setup**_](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup)
-  * [_**(Win) xServer - Installation and Configuration Guide**_](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Installation-and-Configuration-Guide)
-   * [_**(Win) xServer configuration**_](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Wallet-Creation)
+  * [(Win) PostgreSQL - Setup](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup)
+  * [(Win) xServer - Installation and Configuration Guide](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Installation-and-Configuration-Guide)
+   * [(Win) xServer configuration](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Wallet-Creation)
 
 * Host Decentralized Apps
 
