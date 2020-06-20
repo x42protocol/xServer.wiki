@@ -1,4 +1,4 @@
-* [_**xServer**_](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Decentralize-the-Future)
+* [_**xServer**_](home)
   * [Tier I]()
   * [Tier II](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
   * [Tier III]()
