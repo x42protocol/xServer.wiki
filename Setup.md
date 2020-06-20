@@ -1,6 +1,6 @@
 Here you will find the guides necessary to setting up your xServer.
 
-You'll need to install the following prerequsistes before getting started:
+You'll need to install the following prerequsistes before getting started, click on your operating system for each of the steps below:
 
 1. PostgreSQL
    * [Windows (WIN)](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup)
