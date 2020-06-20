@@ -1,6 +1,3 @@
-* [_**x42 Protocol**_](Home)
-  * [About x42](https://github.com/x42protocol/xCore/wiki)
-
 * [_**xServer**_](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Decentralize-the-Future)
   * [Identity and Reputation System](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
 
@@ -11,4 +8,6 @@
 
 * Host Decentralized Apps
 
-* [_**xCore**_](https://github.com/x42protocol/xCore/wiki)
+* [_**x42 Protocol**_](Home)
+  * [About x42](https://github.com/x42protocol/xCore/wiki)
+  * [_**xCore**_](https://github.com/x42protocol/xCore/wiki)
