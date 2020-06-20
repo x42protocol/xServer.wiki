@@ -13,3 +13,6 @@ You can click here to learn more about the details of each xServer Tier:
 [Tier I - The Backbone]
 [Tier II - The Profiler]
 [Tier III - The Spy]
+
+
+The complete xServer network allows all users to use a Blockchain DApp Store that allows for the download, upload, rating and maintain all decentralized applications installed on your xServers and xCore wallets. It is fairly similar to the Google Play or Apple Store to allow for ease of use.
