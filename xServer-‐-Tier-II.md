@@ -6,4 +6,4 @@ _Capabilities of the Tier II xServer:_
 1. All capabilities of the Tier I xServer, including staking
 2. Has more voting power than a Tier I
 3. Allows for the network creation for xProfiles
-4. Hosts the entire [Identity and Reputation System](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
+4. Hosts the entirety of the [Identity and Reputation System](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
