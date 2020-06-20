@@ -1,7 +1,7 @@
 * [_**xServer**_](home)
-  * Tier I
-  * [Tier II](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
-  * Tier III
+  * [Tier I](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-I)
+  * [Tier II](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-II)
+  * [Tier III](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-III)
 
 * [_**Setup Guide**_](Setup)
 
