@@ -40,7 +40,7 @@ After installing the wallet and setting up the database connection via our [last
 
 ![xs5](https://user-images.githubusercontent.com/59352730/85178132-1d7dc480-b254-11ea-9004-65d5db53e345.png)
 
-Your xServer cold staking wallet is not created and you can back it easily at these locations according to your OS.
+Your xServer hot staking wallet is now created and you can back it easily at these locations according to your OS.
 
 Windows config location:
 %AppData%\xServerData\
