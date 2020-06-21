@@ -3,6 +3,5 @@ The Tier III xServer requires one hundred thousand coins (100,000 x42) to be sen
 
 _Capabilities of the Tier III xServer:_
 
-1. All capabilities of the Tier I xServer, including being able to stake a portion of its funds
-2. Has more network voting power than a Tier II
-3. Instant and private transactions
+1. All capabilities of the Tier I xServer, including being able to stake a portion of its funds.
+2. Provides the entire network with the ability to make instant and private transactions by paying a small fee to the T3 owner.
