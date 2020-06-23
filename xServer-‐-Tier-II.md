@@ -5,3 +5,5 @@ _Capabilities of the Tier II xServer:_
 1. All capabilities of the Tier I xServer, including staking
 2. Allows for the network creation for xProfiles
 3. Hosts the entirety of the [Identity and Reputation System](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
+
+A T2 xServer will receive a secondary stream of income from all the xProfile related activities, be those the registration of new profiles, the modification of existing ones and all activities related to information requests, as well as all information interactions related to xProfiles.
