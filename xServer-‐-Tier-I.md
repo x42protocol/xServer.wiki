@@ -6,5 +6,5 @@ _Capabilities of the Tier I xServer:_
 1. Cold Staking via the delegation system ([xCore](https://github.com/x42protocol/xCore/wiki))
 2. Hosting of decentralized applications
 3. Ability to test new features before they are implemented into the xCore wallet
-4. Hosting of side blockchains (TBI)
-5. Processes smart contracts (TBI)
+4. Hosting of side blockchains ([TBI](https://github.com/x42protocol/xServer/wiki/Future-implementation))
+5. Processes smart contracts ([TBI](https://github.com/x42protocol/xServer/wiki/Future-implementation))
