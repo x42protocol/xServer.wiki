@@ -18,3 +18,5 @@ You can click here to learn more about the details of each xServer Tier:
 [Tier III - 'The Spy'](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-III)
 
 The complete xServer network allows all users to use a Blockchain DApp Store that allows for the download, upload, rating and maintain all decentralized applications installed on your xServers and xCore wallets. It is fairly similar to the Google Play or Apple Store to allow for ease of use.
+
+The x42 Protocol Core development team can be easily contacted via our [Twitter](https://twitter.com/x42protocol) and [Discord](https://discord.gg/tdN4ue6).
