@@ -2,7 +2,7 @@
 
 ![xs1](https://user-images.githubusercontent.com/41244965/85176865-0e891900-b238-11ea-9b60-f040f7ceec65.png)
 
-Welcome to [x42 Protocol](x42.tech)'s xServer wiki page.
+Welcome to [x42 Protocol](https://www.x42.tech/)'s xServer wiki page.
 
 This page is dedicated to introducing, explaining the function, features and implementation of xServers in the xServer network. This wiki is ever evolving and all users are invited to take part in making it better, you can do so by adding a new issue under the 'Wiki Updates' label [here](https://github.com/x42protocol/xServer/issues).
 
