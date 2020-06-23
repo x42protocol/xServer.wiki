@@ -2,6 +2,8 @@
 
 You'll need to install the following prerequsistes before getting started, click on your operating system for each of the steps below:
 
+- xServer Tier I and II
+
 1. _**PostgreSQL**_
    * [Windows (WIN)](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup)
    * Linux (TUX)
@@ -17,3 +19,7 @@ You'll need to install the following prerequsistes before getting started, click
 4. _**xServer setup using [xCore](https://github.com/x42protocol/xCore/wiki)**_
    * [Windows (WIN)](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore) 
    * Linux (TUX)
+
+- xServer Tier III
+
+1. _To be implemented_
