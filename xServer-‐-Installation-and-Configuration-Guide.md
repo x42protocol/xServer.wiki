@@ -1,6 +1,7 @@
 **How to install xServer**
 
-This guide works for every Tier of xServer (T1, T2 and T3).
+_This guide works for every Tier of xServer (T1, T2 and T3)_.
+
 Do not do this before you install PostgreSQL, you can find the guide [here](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup).
 
 1. Download the latest xServer version [here](https://github.com/x42protocol/xServer/releases).
