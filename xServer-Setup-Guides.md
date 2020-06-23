@@ -22,4 +22,4 @@ You'll need to install the following prerequsistes before getting started, click
 
 - xServer Tier III:
 
-1. _To be implemented_
+1. [TBI](https://github.com/x42protocol/xServer/wiki/Future-implementation)
