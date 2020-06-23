@@ -1,5 +1,4 @@
-xServer - Tier II
-The Tier II xServer requires twenty thousand coins to be locked (20,000 x42) on the main blockchain. This xServer provides several very useful types of services to the entire network, allowing even mobile users to use the provided servers if they pay a small fee to the service provider.
+The Tier II (T2) xServer requires twenty thousand coins to be locked (20,000 x42) on the main blockchain. This xServer provides several very useful types of services to the entire network, allowing even mobile users to use the provided servers if they pay a small fee to the service provider.
 
 _Capabilities of the Tier II xServer:_
 
