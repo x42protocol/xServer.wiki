@@ -2,7 +2,7 @@
 
 You'll need to install the following prerequsistes before getting started, click on your operating system for each of the steps below.
 
-- xServer [Tier I](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-I) and [II](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-II):
+- xServer [Tier I](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-I), [II](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-II) and [III](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-III):
 
 1. _**PostgreSQL**_
    * [Windows (WIN)](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup)
