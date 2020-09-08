@@ -20,6 +20,6 @@ You'll need to install the following prerequsistes before getting started, click
    * [Windows (WIN)](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore) 
    * Linux (TUX)
 
-- xServer [Tier III] - Anonymous Transactions(https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-III):
+- xServer [Tier III] - Anonymous Transactions (https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-III):
 
 1. [TBI](https://github.com/x42protocol/xServer/wiki/Future-implementation)
