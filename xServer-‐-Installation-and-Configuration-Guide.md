@@ -3,7 +3,9 @@
 _This guide works for every Tier of xServer (T1, T2 and T3)_.
 
 Before you move on with the installation you need to open two _**TCP**_ ports on your router and system firewall:
+
 Mainnet Ports - 52342 and 4242 
+
 Testnet Ports - 62342 and 4243
 
 Only open _**one of those sets of ports**_, if you are _**running your xServer on the main live network use ports 52342 and 4242**_.
