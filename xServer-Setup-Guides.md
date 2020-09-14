@@ -1,5 +1,7 @@
 # Here you will find the guides necessary to setting up your xServer.
 
+Warning: A cabled, stable internet connection is paramount for the setup and maintenance of xServer, we highly advise YOU DO NOT setup your xServer on Wi-Fi.
+
 You'll need to install the following prerequsistes before getting started, click on your operating system for each of the steps below.
 
 - xServer [Tier I](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-I), [II](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-II) and [III](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-III):
