@@ -2,15 +2,18 @@
 
 _This guide works for every Tier of xServer (T1, T2 and T3)_.
 
-Before you move on with the installation you need to open two _**TCP**_ ports on your router and system firewall:
+Before you move on with the installation you need to open two _**TCP**_ ports on your _**router and system firewall**_, your xServer client will tell you if the ports have not been successfully opened.
 
-Mainnet Ports - 52342 and 4242 
+Only open _**one of those sets of ports**_, if you are _**running your xServer on the main live network (99% of users) use ports 52342 and 4242**_.
 
-Testnet Ports - 62342 and 4243
+Mainnet Ports - 52342 and 4242
 
-Only open _**one of those sets of ports**_, if you are _**running your xServer on the main live network use ports 52342 and 4242**_.
+Testnet Ports - 62342 and 4243 (for alpha and beta testers only)
 
-Do not do this before you install PostgreSQL, you can find the guide [here](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup).
+
+Do not do the following steps before you install PostgreSQL, you can find the guide [here](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup).
+
+When PostgreSQL is fully installed you can start installing the xServer software:
 
 1. Download the latest xServer version [here](https://github.com/x42protocol/xServer/releases).
 
