@@ -42,8 +42,8 @@ After installing the wallet and setting up the database connection via our [last
 
 Your xServer hot staking wallet is now created and you can back it easily at these locations according to your OS.
 
-Windows config location:
-%AppData%\xServerData\
+Windows [WIN] config location:
+%AppData%\Roaming\Blockcore\x42\x42Main
 
-Linux config location:
-Located in your home directory ~/.xServerData/
+Linux [TUX] and Mac [MAC] config location:
+Located in your home directory ~/.Blockcore
