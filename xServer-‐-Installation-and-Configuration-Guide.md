@@ -59,3 +59,5 @@ Take out the hashtag/comment (#) at the beginning of the line, edit it with your
 _**This is the string that allows for PostgreSQL connection with xServer, without the correct information the server will not start**_. 
 
 c. Save the file xServer.conf file after you have made the changes.
+
+d. Your xServer is now ready to be launched.
