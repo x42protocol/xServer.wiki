@@ -33,6 +33,7 @@ c. Check ‘Run xServer’ and click ‘Finish’. xServer will open and you can
 
 a. Go to the xServer folder:
 Windows config location: %AppData%\Roaming\xServerData\Main\YOURDATABASENAME
+
 Linux config location: Located in your home directory ~/
 
 b. Edit the xServer.conf file to make any configuration changes for the desired environment.
