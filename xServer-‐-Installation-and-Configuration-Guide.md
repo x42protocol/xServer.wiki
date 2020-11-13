@@ -28,7 +28,7 @@ b. Use the default Destination Folder, click ‘Install’.
 
 ![xs2](https://user-images.githubusercontent.com/59352730/85173969-ca534400-b24a-11ea-97d9-6ce29336f052.png)
 
-c. Check ‘Run xServer’ and click ‘Finish’. xServer will open and you can immediately close it, this is done so some system files are created for the configuration step.
+c. Check ‘Run xServer’ and click ‘Finish’. xServer will open and you can immediately close it after it loads, this is done so some system files are created for the connections and configuration step.
 
 ![xs3](https://user-images.githubusercontent.com/59352730/85174088-02f31d80-b24b-11ea-850f-bb7282097062.png)
 
@@ -36,9 +36,9 @@ c. Check ‘Run xServer’ and click ‘Finish’. xServer will open and you can
 
 a. Go to the xServer folder:
 
-Windows config location: %AppData%\Roaming\xServerData\Main\YOURDATABASENAME
+Windows [WIN] config location: %AppData%\Roaming\xServerData\Main\YOURDATABASENAME
 
-Linux config location: Located in your home directory ~/
+Linux [TUX] and Mac [MAC] config location: Located in your home directory ~/
 
 b. Edit the xServer.conf file to make any configuration changes for the desired environment.
 
