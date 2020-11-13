@@ -44,16 +44,18 @@ b. Edit the xServer.conf file to make any configuration changes for the desired 
 
 ![xs4](https://user-images.githubusercontent.com/59352730/85174419-b8be6c00-b24b-11ea-8534-33577c4ea09c.png)
 
-Find this string on the text file
+Find this string on the text file:
 
 **#connectionstring=User ID=postgres;Password=password;Host=localhost;Port=5432;Database=x42;**
 
-**Do not forget to take out the line comment (#) otherwise the connection string will not work.**
+Take out the hashtag/comment (#) at the beginning of the line, edit it with your chosen password, port and database name, for this example we used '123456' as a password, the default '5432' PostgreSQL port and x42 for the database name yours will look similar to this:
 
-Edit it with your chosen password, port and database name, for this example we used '123456' as a password, the default '5432' PostgreSQL port and x42 for the database name, yours will look similar to this:
 
 **connectionstring=User ID=postgres;Password=_123456_;Host=localhost;Port=5432;Database=x42;**
 
-This is the string that allows for PostgreSQL connection with xServer, without it the server will not start. 
 
-Save the file xServer.conf file after you have made the changes.
+**Do not forget to take out the line comment (#) otherwise the connection string will not work**.
+
+_**This is the string that allows for PostgreSQL connection with xServer, without the correct information the server will not start**_. 
+
+c. Save the file xServer.conf file after you have made the changes.
