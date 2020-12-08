@@ -1,4 +1,5 @@
 **Install xServer on your VPS or dedicated PC**
+
 The x42 Core development team **highly** advises users to create vps' that have at least 2 gb of RAM for dedicated hosting of xServers on Linux (TUX), for newer Windows (WIN) systems like windows 10 or windows server 2019 we advise 4 gb of RAM.
 
 First, we will install xServer’s database using PostgreSQL.
