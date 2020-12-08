@@ -1,12 +1,12 @@
 The wallet creation process for xServer is very straightforward, users should always remember a few important security steps that must be taken during the creation of a cryptocurrency wallet.
 
-a. _**Always choose strong passwords that you will remember or that you can write down somewhere safe**_.
+a. _**Always choose strong passwords that you will remember or that you can write down and store somewhere safe**_.
 
-b. _**Always backup your wallet file in an offline flash drive or similar data device**_.
+b. _**Always backup your wallet file in an offline flash drive or similar data device, DO NOT USE ONLINE SERVICES like Dropbox or Google Drive for your wallets**_.
 
-c. _**Never screenshot your seed words or password**_.
+c. _**Never, under any circumstances screenshot your seed words or password**_.
 
-d. _**Never share your seed word, password or wallet file with anyone else**_.
+d. _**Never share your seed words, passwords or wallet files with anyone else**_.
 
 These simple steps will decrease the likelyhood of you losing access to your funds exponentially, please follow them.
 
