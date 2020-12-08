@@ -1,6 +1,6 @@
 # Here you will find the guides necessary to setting up your xServer.
 
-_**DISCLAIMERS: A cabled, stable internet connection is paramount for the setup and maintenance of xServer, we highly advise YOU DO NOT setup your xServer on Wi-Fi.**_
+_**DISCLAIMERS: A cabled, stable internet connection is paramount for the setup and maintenance of xServer, we highly advise YOU DO NOT setup your xServer on a Wi-Fi (or any other wireless) connection.**_
 
 _**You will also need full control over your firewall and router settings to open the required ports.**_
 
