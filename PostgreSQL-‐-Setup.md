@@ -63,4 +63,4 @@ o. Now you will be prompted to reboot your computer, save your work and click â€
 
 ![pgre13](https://user-images.githubusercontent.com/59352730/85172090-bc032900-b246-11ea-86c3-6335d59776e9.png)
 
-The PostgreSQL database is now installed, you can move on to the next step of installation, the guide can be found [here](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Installation-and-Configuration-Guide) 
+The PostgreSQL database is now installed, you can move on to the next step of installation, the guide can be found [here](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Installation-and-Configuration-Guide).
