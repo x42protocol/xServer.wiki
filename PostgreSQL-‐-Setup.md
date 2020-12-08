@@ -2,6 +2,8 @@
 
 _The x42 Core development team **highly** advises users to create vps' that have at least 2 gb of RAM for dedicated hosting of xServers on Linux (TUX), for newer Windows (WIN) systems like windows 10 or windows server 2019 we advise 4 gb of RAM or above._
 
+_**Smaller systems **can** be used but the results may be less than satisfactory, the xServer owner also has to take into consideration that each and every new DApp hosted on this machine will take resources, make sure you have enough CPU, RAM and network bandwidth to properly host all applications you want to support.**_
+
 
 First, we will install xServer’s database using PostgreSQL.
 
