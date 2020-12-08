@@ -2,7 +2,7 @@ The wallet creation process for xServer is very straightforward, users should al
 
 a. _**Always choose strong passwords that you will remember or that you can write down and store somewhere safe**_.
 
-b. _**Always backup your wallet file in an offline flash drive or similar data device, DO NOT USE ONLINE SERVICES like Dropbox or Google Drive for your wallets**_.
+b. _**Always backup your wallet file in an offline flash drive or similar data device, DO NOT USE ONLINE SERVICES like Dropbox or Google Drive for your wallets or wallet related information**_.
 
 c. _**Never, under any circumstances screenshot your seed words or password**_.
 
