@@ -8,7 +8,7 @@ c. _**Never, under any circumstances, screenshot your seed words or password**_.
 
 d. _**Never share your seed words, passwords or wallet files with anyone else**_.
 
-These simple steps will decrease the likelyhood of you losing access to your funds exponentially, please follow them.
+These simple steps will greatly decrease the likelihood of you losing access to your funds exponentially, please follow them.
 
 After installing the wallet and setting up the database connection via our [last guide](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Installation-and-Configuration-Guide) you can proceed with the creation of a new xServer cold staking wallet.
 
