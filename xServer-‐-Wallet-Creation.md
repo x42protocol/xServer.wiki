@@ -24,7 +24,7 @@ After installing the wallet and setting up the database connection via our [last
 
 ![xs2](https://user-images.githubusercontent.com/59352730/85177347-4bfaa000-b252-11ea-91c6-ffca8221e42d.png)
 
-5. Write down your seed words in pen and paper, never screenshot them. When you are done click 'Continue'
+5. Write down your seed words in pen and paper, _**never screenshot them**_. When you are done click 'Continue'
 
 ![xs3](https://user-images.githubusercontent.com/59352730/85177859-641eef00-b253-11ea-946a-2e25eec5e57a.png)
 
