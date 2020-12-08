@@ -20,7 +20,7 @@ After installing the wallet and setting up the database connection via our [last
 
 ![xs1](https://user-images.githubusercontent.com/59352730/85177312-3a18fd00-b252-11ea-8758-c532f5b64ac4.png)
 
-4. You will be greeted by a splash screen that requires you to create a new xServer wallet file. Make sure you create a strong password that you can remember. When you are done click 'Create Main Wallet'.
+4. You will be greeted by a splash screen that requires you to create a new xServer wallet file. _**Make sure you create a strong password that you can remember**_. When you are done click 'Create Main Wallet'.
 
 ![xs2](https://user-images.githubusercontent.com/59352730/85177347-4bfaa000-b252-11ea-91c6-ffca8221e42d.png)
 
