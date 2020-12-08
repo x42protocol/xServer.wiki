@@ -4,7 +4,7 @@ a. _**Always choose strong passwords that you will remember or that you can writ
 
 b. _**Always backup your wallet file in an offline flash drive or similar data device, DO NOT USE ONLINE SERVICES like Dropbox or Google Drive for your wallets or wallet related information**_.
 
-c. _**Never, under any circumstances screenshot your seed words or password**_.
+c. _**Never, under any circumstances, screenshot your seed words or password**_.
 
 d. _**Never share your seed words, passwords or wallet files with anyone else**_.
 
