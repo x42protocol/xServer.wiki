@@ -62,4 +62,4 @@ d. If all else fails:
 05. [WIN/TUX] Delete the entirety of the /Blockcore/x42/x42Test folder, this will trigger a full resync of the blockchain, this may take several hours.
 
 
-For more additional information and advanced help head to our discord #support channel that can be found [here](https://discord.gg/jZFR9Ce).
+For more additional information and advanced help head to our discord #xserver-support channel that can be found [here](https://discord.gg/P9xpjeFhSz).
