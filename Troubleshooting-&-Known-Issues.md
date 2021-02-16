@@ -1,8 +1,11 @@
 [xServer](https://github.com/x42protocol/xServer/wiki) has some minor known issues, and here you can find a step by step of how to get around most errors.
 
 The tag WIN is for Windows systems, TUX is for Linux systems.
+
 Root Folder for WIN systems: %appdata%, you will see three x42 related folders here, Blockcore, xServer and xServerData.
+
 Root Folder for TUX systems: ., you will see three x42 related folders here, .Blockcore, .xServer and .xServerData.
+
 If you see the tag [WIN/TUX] these are fixes applicable to both systems.
 
 
