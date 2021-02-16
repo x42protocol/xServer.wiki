@@ -3,6 +3,9 @@
   * [Tier II](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-II)
     * [Identity and Reputation System](https://github.com/x42protocol/xServer/wiki/Identity-and-Reputation-System)
   * [Tier III](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-III)
+  * [Troubleshooting & Known Issues](https://github.com/x42protocol/xServer/wiki/Troubleshooting-&-Known-Issues)
+
+
 
 * [_**xServer Setup Guides**_](https://github.com/x42protocol/xServer/wiki/xServer-Setup-Guides)
 
