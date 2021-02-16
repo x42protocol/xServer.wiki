@@ -4,6 +4,11 @@ _**DISCLAIMERS: A cabled, stable internet connection is paramount for the setup 
 
 _**You will also need full control over your firewall and router settings to open the required ports.**_
 
+
+Root Folder for WIN systems: %appdata%, you will see three x42 related folders here, Blockcore, xServer and xServerData.
+Root Folder for TUX systems: ., you will see three x42 related folders here, .Blockcore, .xServer and .xServerData.
+
+
 You'll need to install the following prerequisites before getting started, click on your operating system for each of the steps below.
 
 - xServer [Tier I](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-I), [II](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-II) and [III](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-III):
