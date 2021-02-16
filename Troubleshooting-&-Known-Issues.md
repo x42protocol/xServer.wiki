@@ -9,6 +9,7 @@ Root Folder for TUX systems: ., you will see three x42 related folders here, .Bl
 If you see the tag [WIN/TUX] these are fixes applicable to both systems.
 
 
+
 a. The following workaround steps work for the following:
 - Not being able to create a wallet
 - Address Indexer not syncing
@@ -21,6 +22,7 @@ a. The following workaround steps work for the following:
 04. [WIN/TUX] (For Address Indexer issues) Delete addressindex.litedb.
 05. [WIN/TUX] (For connection issues) Delete peers.json.
 06. [WIN/TUX] Reboot your PC/VPS.
+
 
 
 b. For problems with database connection:
@@ -39,6 +41,7 @@ connectionstring=User ID=postgres;Password=YOUR-CHOSEN-POSTGRESQL-PASSWORD;Host=
 05. [WIN] If you are still having issues reboot your PC/VPS.
 
 
+
 c. Software not recognizing the creation of the server wallet:
 
 01. [WIN] (Optional) Make sure your PC clock is properly synced, we highly advise users to install this software: https://www.timesynctool.com/
@@ -47,6 +50,7 @@ c. Software not recognizing the creation of the server wallet:
 If it has: Remove any delegated funds using your xCore client ‘Cold Staking’ interface and then delete said file.
 If it has not: Go to step 04.
 04. [WIN/TUX] Delete the txdb folder.
+
 
 
 d. If all else fails:
