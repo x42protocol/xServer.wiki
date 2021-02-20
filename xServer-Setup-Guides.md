@@ -10,6 +10,8 @@ _**Warning: Do not run both xCore and xServer clients on the same computer.**_
 Root Folder for WIN systems: %appdata%, you will see three x42 related folders here, Blockcore, xServer and xServerData.
 Root Folder for TUX systems: ., you will see three x42 related folders here, .Blockcore, .xServer and .xServerData.
 
+Before you start on the xServer side of the configuration make sure you have a properly setup xCore client on a secondary machine to delegate the cold funds to xServer, you have find the guide on how to do this [here](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore).
+
 
 You'll need to install the following prerequisites before getting started, click on your operating system for each of the steps below.
 
