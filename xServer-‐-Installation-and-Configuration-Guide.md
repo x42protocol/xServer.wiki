@@ -60,7 +60,7 @@ _**This is the string that allows for PostgreSQL connection with xServer, withou
 
 c. Save the file xServer.conf file after you have made the changes.
 
-d. Open the xServer and let it fully synchronize without creating a wallet.
+d. Open the xServer and let it fully synchronize without creating a wallet. This process may take several hours.
 
 e. Your xServer is now ready to be launched.
 
