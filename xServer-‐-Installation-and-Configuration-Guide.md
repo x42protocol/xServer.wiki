@@ -60,6 +60,8 @@ _**This is the string that allows for PostgreSQL connection with xServer, withou
 
 c. Save the file xServer.conf file after you have made the changes.
 
-d. Your xServer is now ready to be launched.
+d. Open the xServer and let it fully synchronize without creating a wallet.
+
+e. Your xServer is now ready to be launched.
 
 You can now proceed to the wallet creation guide that can be found [here](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Wallet-Creation).
