@@ -4,6 +4,8 @@ _**DISCLAIMERS: A cabled, stable internet connection is paramount for the setup 
 
 _**You will also need full control over your firewall and router settings to open the required ports.**_
 
+_**Warning: Do not run both xCore and xServer clients on the same computer.**_
+
 
 Root Folder for WIN systems: %appdata%, you will see three x42 related folders here, Blockcore, xServer and xServerData.
 Root Folder for TUX systems: ., you will see three x42 related folders here, .Blockcore, .xServer and .xServerData.
