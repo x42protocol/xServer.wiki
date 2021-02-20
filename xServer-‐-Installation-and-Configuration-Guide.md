@@ -1,5 +1,7 @@
 **How to install xServer**
 
+_**Warning: Do not run both xCore and xServer clients on the same computer.**_
+
 _This guide works for every Tier of xServer (T1, T2 and T3)_.
 
 Before you move on with the installation you need to open two _**TCP**_ ports on your _**router and system firewall**_, your xServer client will tell you if the ports have not been successfully opened.
