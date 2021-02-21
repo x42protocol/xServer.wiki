@@ -66,4 +66,11 @@ d. Open the xServer and let it fully synchronize without creating a wallet. This
 
 e. Your xServer is now ready to be launched. After you launch the client do not interact with it for a full sixty seconds.
 
+Optional steps (node check):
+
+a. You can monitor the state of your node by accessing this page: http://localhost:42220/logs
+If you get a page offline or unreachable page error your node is not properly running, reboot your PC/VPS and launch the client again OR close the xServer client and go to your task manager (or equivalent) and click 'End Task' on all x42 and blockcore-related processes.
+
+b. Relaunch your client, wait a full minute before unlocking it.
+
 You can now proceed to the wallet creation guide that can be found [here](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Wallet-Creation).
