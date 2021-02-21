@@ -64,6 +64,6 @@ c. Save the file xServer.conf file after you have made the changes.
 
 d. Open the xServer and let it fully synchronize without creating a wallet. This process may take several hours.
 
-e. Your xServer is now ready to be launched.
+e. Your xServer is now ready to be launched. After you launch the client do not interact with it for a full sixty seconds.
 
 You can now proceed to the wallet creation guide that can be found [here](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Wallet-Creation).
