@@ -65,13 +65,13 @@ o. Now you will be prompted to reboot your computer, save your work and click â€
 
 ![pgre13](https://user-images.githubusercontent.com/59352730/85172090-bc032900-b246-11ea-86c3-6335d59776e9.png)
 
-Optional steps (installation check and errors):
+Optional steps proposed by buta on discord (installation check and errors):
 
 a. [WIN] Open this webpage: http://127.0.0.1:49684/ and enter your chosen PostgreSQL password.
 
 b. [WIN] Click on 'Servers', if no error pis shown than you can initiate the installation of your xServer client. If you get any errors restart your PC/VPS again.
 
-c. [WIN] If there is still an error the installation may have been corrupted. Uninstall PostgreSQL than delete all remaining files located here 'C:\Program Files\PostgreSQL'
+c. [WIN] If there is still an error the installation may have been corrupted. Uninstall PostgreSQL then delete all remaining files located here 'C:\Program Files\PostgreSQL'
 
 d. Restart your computer.
 
