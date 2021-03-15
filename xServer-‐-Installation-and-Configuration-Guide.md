@@ -1,6 +1,6 @@
 **How to install xServer**
 
-_**Warning: Do not run both xCore and xServer clients on the same computer.**_
+_**Warning: Do not install and/or run both xCore and xServer clients on the same computer.**_
 
 _This guide works for every Tier of xServer (T1, T2 and T3)_.
 
