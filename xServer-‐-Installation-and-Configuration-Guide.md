@@ -12,6 +12,7 @@ Mainnet Ports - 52342 and 4242
 
 Testnet Ports - 62342 and 4243 (for alpha and beta testers only)
 
+_**These ports only need to be opened on the xServer machine or VPS, xCore doesn't need open ports.**_
 
 Do not do the following steps before you install PostgreSQL, you can find the guide [here](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup).
 
