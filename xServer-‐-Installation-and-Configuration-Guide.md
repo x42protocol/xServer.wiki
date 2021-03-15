@@ -5,7 +5,7 @@ _**Warning: Do not install and/or run both xCore and xServer clients on the same
 _This guide works for every Tier of xServer (T1, T2 and T3)_.
 
 Before you move on with the installation you need to open two _**TCP**_ ports on your _**router and system firewall**_, your xServer client will tell you if the ports have not been successfully opened. 
-This process is unique to each system and the user has to be capable of doing this on their own.
+This process is unique to each system and our users are expected to be capable of doing this on their own, support won't be provided for this step on our discord support channels.
 
 Only open _**one of those sets of ports**_, if you are _**running your xServer on the main live network (99.9% of users) use ports 52342 and 4242**_.
 
