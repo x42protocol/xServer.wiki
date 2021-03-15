@@ -10,6 +10,8 @@ d. _**Never share your seed words, passwords or wallet files with anyone else**_
 
 These simple steps will greatly decrease the likelihood of you losing access to your funds, _**please follow all them**_.
 
+_**The xServer wallet will never hold active hot funds, only the xCore wallet has access or can transact said funds.**_
+
 After installing the wallet and setting up the database connection via our [last guide](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Installation-and-Configuration-Guide) you can proceed with the creation of a new xServer cold staking wallet.
 
 1. Open your xServer client.
