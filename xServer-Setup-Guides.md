@@ -41,3 +41,5 @@ You'll need to install the following prerequisites before getting started, click
 - xServer [Tier III](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Tier-III) - Anonymous Transactions:
 
 1. [TBI](https://github.com/x42protocol/xServer/wiki/Future-implementation)
+
+If you have found any issues not listed on our [Troubleshooting Guides](https://github.com/x42protocol/xServer/wiki/Troubleshooting-&-Known-Issues) head to our [discord support channel for xServer](https://discord.gg/P9xpjeFhSz).
