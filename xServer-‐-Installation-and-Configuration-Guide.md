@@ -20,7 +20,7 @@ When PostgreSQL is fully installed you can start installing the xServer software
 
 1. Download the latest xServer version [here](https://github.com/x42protocol/xServer/releases).
 
-2. Install xServer Beta by following these steps:
+2. Install xServer by following these steps:
 
 a. Click ‘I Agree’.
 
