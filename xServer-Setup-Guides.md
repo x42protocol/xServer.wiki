@@ -2,7 +2,7 @@
 
 _**DISCLAIMERS: A cabled, stable internet connection is paramount for the setup and maintenance of xServer, we highly advise YOU DO NOT setup your xServer on a Wi-Fi (or any other wireless) connection.**_
 
-_**We also advise users to not setup their xServer client on their home PCs or servers if they do not have full control over their network, many ISPs implement blocks of various types on regular home networks.**_
+_**We also advise users to not setup their xServer client on their home PCs or servers if they do not have full control over their network, many ISPs implement blocks of various types on regular home networks. Users should also be aware that xServers hosted outside Data Centers (where VPS' are hosted) will not have the same internet and electricity stability as the ones that are.**_
 
 
 _**You will also need full control over your firewall and router settings to open the required ports.**_
