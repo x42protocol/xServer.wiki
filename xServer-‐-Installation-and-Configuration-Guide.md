@@ -8,9 +8,9 @@ Before you move on with the installation you need to open two _**TCP**_ ports on
 
 Only open _**one of those sets of ports**_, if you are _**running your xServer on the main live network (99.9% of users) use ports 52342 and 4242**_.
 
-Mainnet Ports - 52342 and 4242
+Mainnet Ports - 52342 and 4242 (TCP)
 
-Testnet Ports - 62342 and 4243 (for alpha and beta testers only)
+Testnet Ports - 62342 and 4243 (for alpha and beta testers only) (TCP)
 
 _**These ports only need to be opened on the xServer machine or VPS, xCore doesn't need open ports.**_
 
