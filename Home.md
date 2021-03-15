@@ -19,6 +19,6 @@ You can click here to learn more about the details of each xServer Tier:
 
 The complete xServer network allows all users to use a Blockchain DApp Store that allows for the download, upload, rating and maintain all decentralized applications installed on your xServers and xCore wallets. It is fairly similar to the Google Play or Apple Store to allow for ease of use.
 
-_**Warning: Do not run both xCore and xServer clients on the same computer.**_
+_**Warning: Do not install and/or run both xCore and xServer clients on the same computer.**_
 
 The x42 Protocol Core development team can be easily contacted via our [Discord](https://discord.gg/tdN4ue6).
