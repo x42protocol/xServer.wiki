@@ -24,7 +24,7 @@ You'll need to install the following prerequisites before getting started, click
 
 1. _**PostgreSQL**_
    * [Windows (WIN)](https://github.com/x42protocol/xServer/wiki/PostgreSQL-%E2%80%90-Setup)
-   * Linux (TUX)
+   * [Linux (TUX)](https://www.postgresql.org/download/)
 
 2. _**Download, Install and Configure xServer**_
    * [Windows (WIN)](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Installation-and-Configuration-Guide)
