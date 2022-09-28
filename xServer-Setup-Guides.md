@@ -14,9 +14,13 @@ _Before you start on the xServer side of the configuration make sure you have a 
 
 Steps listed below have a [WIN] or [TUX] designation for Windows and Linux machines respectively.
 
-Root Folder for WIN systems: %appdata%, you will see three x42 related folders here, Blockcore, xServer and xServerData.
+Root Folder for WIN systems: %appdata%
 
-Root Folder for TUX systems: ., you will see three x42 related folders here, .Blockcore, .xServer and .xServerData.
+You will see three x42 related folders here, Blockcore, xServer and xServerData.
+
+Root Folder for TUX systems: .
+
+You will see three x42 related folders here, .Blockcore, .xServer and .xServerData.
 
 
 You'll need to install the following prerequisites before getting started, click on your operating system for each of the steps below.
