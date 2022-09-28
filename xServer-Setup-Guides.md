@@ -28,11 +28,11 @@ You'll need to install the following prerequisites before getting started, click
 
 2. _**Download, Install and Configure xServer**_
    * [Windows (WIN)](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Installation-and-Configuration-Guide)
-   * Linux (TUX)
+   * [Linux (TUX)](https://github.com/x42protocol/xServer/wiki/Linux-and-the-xServer-Setup-Process)
 
 3. _**Wallet Creation**_
    * [Windows (WIN)](https://github.com/x42protocol/xServer/wiki/xServer-%E2%80%90-Wallet-Creation)
-   * Linux (TUX)
+   * [Linux (TUX)](https://github.com/x42protocol/xServer/wiki/Linux-and-the-xServer-Setup-Process)
 
 4. _**xServer setup using [xCore](https://github.com/x42protocol/xCore/wiki)**_
    * [Windows (WIN)](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore) 
