@@ -36,7 +36,7 @@ You'll need to install the following prerequisites before getting started, click
 
 4. _**xServer setup using [xCore](https://github.com/x42protocol/xCore/wiki)**_
    * [Windows (WIN)](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore) 
-   * Linux (TUX)
+   * [Linux (TUX)](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore)
 
 _**After your xServer client is installed and configured we highly advise you syncronize it without unlocking it, doing that will speed up the syncing and indexing process immensely.**_
 
