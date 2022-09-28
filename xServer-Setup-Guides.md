@@ -1,5 +1,7 @@
 # Here you will find the guides necessary to setting up your xServer.
 
+The x42 Core Development team highly encourages anyone that wants to host an xServer to do so, we also advise a Linux machine to be used for this process.
+
 _**DISCLAIMERS: A cabled, stable internet connection is paramount for the setup and maintenance of xServer, we highly advise YOU DO NOT setup your xServer on a Wi-Fi (or any other wireless) connection.**_
 
 _**We also advise users to not setup their xServer client on their home PCs or servers if they do not have full control over their network, many ISPs implement blocks of various types on regular home networks. Users should also be aware that xServers hosted outside Data Centers (where VPS' are hosted) will not have the same internet and electricity stability as the ones that are.**_
@@ -38,6 +40,6 @@ You'll need to install the following prerequisites before getting started, click
    * [Windows (WIN)](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore) 
    * [Linux (TUX)](https://github.com/x42protocol/xCore/wiki/How-to-host-a-xServer-using-xCore)
 
-_**After your xServer client is installed and configured we highly advise you syncronize it without unlocking it, doing that will speed up the syncing and indexing process immensely.**_
+_**After your xServer client is installed and configured we highly advise you synchronize it without unlocking it, doing that will speed up the syncing and indexing process immensely.**_
 
 If you have found any issues not listed on our [Troubleshooting Guides](https://github.com/x42protocol/xServer/wiki/Troubleshooting-&-Known-Issues) head to our [Discord Support Channel for xServer](https://discord.gg/P9xpjeFhSz).
