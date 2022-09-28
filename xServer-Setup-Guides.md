@@ -1,6 +1,6 @@
 # Here you will find the guides necessary to setting up your xServer.
 
-The x42 Core Development team highly encourages anyone that wants to host an xServer to do so, we also advise a Linux machine to be used for this process.
+The x42 Core Development team highly encourages anyone that wants to host an xServer to do so, we also advise the new xServer owners to use Linux machine for this process, it streamlines the hosting immensely and it is also more cost-effective and uses less computing resources in general.
 
 _**DISCLAIMERS: A cabled, stable internet connection is paramount for the setup and maintenance of xServer, we highly advise YOU DO NOT setup your xServer on a Wi-Fi (or any other wireless) connection.**_
 
