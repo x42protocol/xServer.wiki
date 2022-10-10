@@ -26,15 +26,15 @@ sudo ufw allow 52342
 
 sudo ufw allow ntp
 
-sudo ufw enable```
-
+sudo ufw enable
+```
 
 We also advise our users to setup [Fail2Ban](https://www.fail2ban.org/wiki/index.php/Main_Page); it is a tool that scans log files and bans IPs that show malicious signs for instance too many password failures, seeking for exploits, etc. Generally, Fail2Ban is then used to update firewall rules to reject the IP addresses for a specified amount of time. It provides basic-level protection against distributed brute-force attacks.
 
 The following command sets up Fail2Ban:
 
-sudo apt install -y fail2ban && sudo systemctl enable fail2ban && sudo service fail2ban start
-
+```sudo apt install -y fail2ban && sudo systemctl enable fail2ban && sudo service fail2ban start
+```
 
 
 **Warning**: If you are running your xServer client on a machine with 8gb of RAM or less we highly advise that you set up a high swap RAM, you can find a [guide](https://linuxhint.com/add-swap-space-ubuntu-22-04/) on how to do it by clicking [here](https://linuxhint.com/add-swap-space-ubuntu-22-04/).
