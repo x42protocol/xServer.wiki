@@ -16,7 +16,7 @@ xServer related ports are the following:
 
 To configure firewall ports to allow SSH and Validator service to communicate you need to input the following commands in your terminal:
 
-sudo ufw allow 22
+```sudo ufw allow 22
 
 sudo ufw allow 443
 
@@ -26,7 +26,7 @@ sudo ufw allow 52342
 
 sudo ufw allow ntp
 
-sudo ufw enable
+sudo ufw enable```
 
 
 We also advise our users to setup [Fail2Ban](https://www.fail2ban.org/wiki/index.php/Main_Page); it is a tool that scans log files and bans IPs that show malicious signs for instance too many password failures, seeking for exploits, etc. Generally, Fail2Ban is then used to update firewall rules to reject the IP addresses for a specified amount of time. It provides basic-level protection against distributed brute-force attacks.
