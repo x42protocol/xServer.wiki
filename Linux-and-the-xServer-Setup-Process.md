@@ -33,7 +33,8 @@ We also advise our users to setup [Fail2Ban](https://www.fail2ban.org/wiki/index
 
 The following command sets up Fail2Ban:
 
-```sudo apt install -y fail2ban && sudo systemctl enable fail2ban && sudo service fail2ban start
+```
+sudo apt install -y fail2ban && sudo systemctl enable fail2ban && sudo service fail2ban start
 ```
 
 
