@@ -1,6 +1,6 @@
 This step is automated on Linux and no further action is required from the user.
 
-We highly advise all Linux users to close all ports that are not in use, [here](https://www.youtube.com/watch?v=JNQnQAm4XjQ) you can find an easy guide on how to do that.
+We highly advise all Linux users to close all ports that are not in use, [here](https://docs.swapdex.network/validator-guides/validator/#fundamental-security-measures) you can find an easy guide on how to do that.
 If you have full access to your router, we advise you close all unused ports on the hardware side as well, not just the on the operational system side.
 
 **Warning**: If you are running your xServer client on a machine with less than 8gb of RAM we highly advise that you set up a high swap RAM, you can find a [guide](https://linuxhint.com/add-swap-space-ubuntu-22-04/) on how to do it by clicking [here](https://linuxhint.com/add-swap-space-ubuntu-22-04/).
