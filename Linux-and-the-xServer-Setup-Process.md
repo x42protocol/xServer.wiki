@@ -9,11 +9,14 @@ UFW stands for uncomplicated firewall and helps ease IP-tables firewall configur
 
 xServer related ports are the following:
 
+- 22 (TCP)
 - 443 (TCP)
 - 4242 (TCP)
 - 52342 (TCP)
 
 To configure firewall ports to allow SSH and Validator service to communicate you need to input the following commands in your terminal:
+
+sudo ufw allow 22
 
 sudo ufw allow 443
 
