@@ -28,6 +28,7 @@ sudo ufw allow ntp
 
 sudo ufw enable
 
+Setup Fail2Ban
 
 
 **Warning**: If you are running your xServer client on a machine with 8gb of RAM or less we highly advise that you set up a high swap RAM, you can find a [guide](https://linuxhint.com/add-swap-space-ubuntu-22-04/) on how to do it by clicking [here](https://linuxhint.com/add-swap-space-ubuntu-22-04/).
