@@ -16,7 +16,8 @@ xServer related ports are the following:
 
 To configure firewall ports to allow SSH and Validator service to communicate you need to input the following commands in your terminal:
 
-```sudo ufw allow 22
+```
+sudo ufw allow 22
 
 sudo ufw allow 443
 
