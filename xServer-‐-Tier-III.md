@@ -6,8 +6,10 @@ This service is pivotal for x42 and the ability to create new servers, host dapp
 
 _Capabilities of the Tier III xServer:_
 
+'''
 1. All capabilities of the Tier I xServer, including being able to stake.
 2. Provides the decentralized DNS service to the entirety of the network.
 3. Provides the decentralized price lock system for the entire x42 Protocol network.
+'''
 
 The T3 server owner gets paid a portion of each service rendered, generating extra x42 over time for both the DNS and Price Lock functions, as well as other features that may be implemented over time.
